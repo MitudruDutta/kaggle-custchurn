@@ -1,0 +1,101 @@
+# IDE & Editor directories
+.vscode/
+.idea/
+.claude/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+
+# Poetry
+poetry.lock
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# ML Model & Data specific
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.hdf5
+*.onnx
+*.pb
+*.pth
+*.pt
+*.weights
+*.model
+
+# ML Framework specific
+catboost_info/
+wandb/
+mlruns/
+lightning_logs/
+.tensorboard/
+runs/
+
+# Data files (keep datasets folder structure but ignore large files)
+*.csv.bak
+*.parquet.bak
+*.feather.bak
+
+# Submission & Output files (optional - uncomment if you don't want to track submissions)
+# submission*.csv
+# output/
+
+# Logs and temp files
+*.log
+logs/
+tmp/
+temp/
+.cache/
+*.tmp
+
+# OS specific
+Thumbs.db
+.env
+.env.local
+.env.*.local
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Misc
+.ipynb_checkpoints/
+*.bak
+*.orig
